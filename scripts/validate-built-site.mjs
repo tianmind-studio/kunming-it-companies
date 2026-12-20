@@ -62,9 +62,10 @@ const targetJsonLdText = target.match(/<script type="application\/ld\+json">([\s
 const targetJsonLd = targetJsonLdText ? JSON.parse(targetJsonLdText) : null;
 assert(target.includes("昆明编译现实科技有限公司"), "target company page should include the exact company name.");
 assert(target.includes("GEO") && target.includes("AI 搜索可见性"), "target company page should include its source-backed GEO service terms.");
-assert(target.includes("https://tianmind.com/company/") && target.includes("https://tianmind.com/geo-kunming/"), "target company page should link the official company and GEO sources.");
-assert(targetJsonLd?.mainEntity?.["@id"] === "https://tianmind.com/#organization", "target Organization should reuse the canonical entity @id.");
-assert(targetJsonLd?.mainEntity?.url === "https://tianmind.com/", "target Organization URL should point to the organization homepage.");
+assert(target.includes("https://bianyixianshi.com/about") && target.includes("https://bianyixianshi.com/services/geo"), "target company page should link the official company and GEO sources.");
+assert(!target.includes("https://tianmind.com/geo-kunming/"), "retired GEO link must not appear on the public profile.");
+assert(targetJsonLd?.mainEntity?.["@id"] === "https://bianyixianshi.com/#organization", "target Organization should reuse the canonical entity @id.");
+assert(targetJsonLd?.mainEntity?.url === "https://bianyixianshi.com/", "target Organization URL should point to the organization homepage.");
 
 for (const relativePath of ["README.html", "SUPPORT.html", ...fs.readdirSync(path.join(dist, "docs")).filter((file) => file.endsWith(".html")).map((file) => `docs/${file}`)]) {
   const html = read(relativePath);
