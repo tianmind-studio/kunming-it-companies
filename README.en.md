@@ -28,6 +28,12 @@ Primary links:
 - Contribution guide: [CONTRIBUTING.md](CONTRIBUTING.md)
 - Public sharing copy: [docs/promotion.md](docs/promotion.md)
 
+## Join the local tech community
+
+Kunming Tech Radar is also a welcoming community for developers, makers, students and anyone curious about technology. Discuss AI, open source, hardware, robotics, products and real-world problems; share your work or simply meet people. Chinese and English are both welcome. No sales pitches or unsolicited promotion.
+
+[Join via WeChat](https://kunming.tianmind.com/?entry=github#community) · **Stay curious. Build together.**
+
 ## Who It Helps
 
 Students can use it to understand local industries before applying for internships or choosing project topics.
