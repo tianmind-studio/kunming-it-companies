@@ -44,6 +44,8 @@ Freelancers and founders can use it as a research map for digital transformation
 
 Companies and institutions can contribute official websites, recruiting pages, technical blogs, open-source pages, and public activity pages so local developers can find them more easily.
 
+[Dataset updates](https://kunming.tianmind.com/docs/radar-updates.html) · [Machine-readable site guide](https://kunming.tianmind.com/llms.txt)
+
 ## Current Data
 
 The main company dataset is [data/companies.json](data/companies.json). Generated outputs are [COMPANIES.md](COMPANIES.md) and [data/companies.csv](data/companies.csv).
@@ -52,13 +54,14 @@ Current coverage:
 
 | Metric | Status |
 | --- | --- |
-| Companies / organizations | 73 |
-| Verified official websites | 24 |
+| Companies / organizations | 78 |
+| Verified official websites | 28 |
 | Verified official pages | 2 |
 | Community pending records | 47 |
-| Weak-source records | 43 |
-| Missing district records | 39 |
-| Strong-source ratio | 36% |
+| Outdated or disputed sources | 1 |
+| Weak-source records | 44 |
+| Missing district records | 42 |
+| Strong-source ratio | 38% |
 | Source leads | 45 public entry points across 9 directions |
 | Community and event sources | [data/communities.csv](data/communities.csv), [data/events.csv](data/events.csv) |
 | Government project portals | [data/gov-projects.csv](data/gov-projects.csv) |

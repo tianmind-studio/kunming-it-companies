@@ -64,19 +64,22 @@
 - 补充官网、招聘页、技术博客、开源主页、活动页等公开入口。
 - 用透明来源让本地生态更容易被看见。
 
+[数据更新记录](https://kunming.tianmind.com/docs/radar-updates.html) · [AI 可读索引](https://kunming.tianmind.com/llms.txt)
+
 ## 当前数据概览
 
 当前主数据源：[`data/companies.json`](data/companies.json)。
 
 | 指标 | 当前状态 |
 | --- | --- |
-| 已收录公司 / 机构 | 73 |
-| 官网已核验 | 24 |
+| 已收录公司 / 机构 | 78 |
+| 官网已核验 | 28 |
 | 官方页核验 | 2 |
 | 社区待复核 | 47 |
-| 弱来源记录 | 43 |
-| 缺区县记录 | 39 |
-| 强来源占比 | 36% |
+| 疑似过期 | 1 |
+| 弱来源记录 | 44 |
+| 缺区县记录 | 42 |
+| 强来源占比 | 38% |
 | 已导出 CSV | [`data/companies.csv`](data/companies.csv) |
 | 来源种子池 | 45 条公开来源入口，覆盖 9 个方向 × 每方向至少 5 条 |
 | 社群 / 活动入口 | [`data/communities.csv`](data/communities.csv)、[`data/events.csv`](data/events.csv) |
@@ -169,7 +172,7 @@ npm run validate
 
 项目宁愿慢一点，也不把没有公开来源的信息写成确定事实。
 
-当前最适合本地开发者参与的是复核队列：47 条 `community_pending`、43 条弱来源和 39 条缺区县记录已经集中列在 [`docs/data-cleanup-plan.md`](docs/data-cleanup-plan.md)。提交公开来源就是对项目最直接的贡献。
+当前最适合本地开发者参与的是复核队列：47 条 `community_pending`、44 条弱来源和 42 条缺区县记录已经集中列在 [`docs/data-cleanup-plan.md`](docs/data-cleanup-plan.md)。提交公开来源就是对项目最直接的贡献。
 
 ## 国内站与 GitHub 的分工
 

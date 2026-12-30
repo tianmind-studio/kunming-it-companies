@@ -24,6 +24,7 @@ const rootFiles = [
   "LICENSE",
   `${indexNowKey}.txt`,
   "robots.txt",
+  "llms.txt",
   "sitemap.xml"
 ];
 
@@ -33,6 +34,7 @@ const docsToRender = [
   "community-guidelines.md",
   "contribution-guide.md",
   "data-change-summary.md",
+  "radar-updates.md",
   "data-cleanup-plan.md",
   "data-quality-report.md",
   "data-schema.md",

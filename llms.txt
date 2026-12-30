@@ -1,0 +1,15 @@
+# Kunming Tech Radar | 昆明科技雷达
+
+> An independent bilingual technology community and public, source-backed dataset for Kunming and Yunnan. 昆明本地科技交流社区与开放数据项目。
+
+## Public resources
+- [Community and search](https://kunming.tianmind.com/): AI, hardware, open source, software teams, events and local digital-project sources.
+- [Verified company records](https://kunming.tianmind.com/companies/): Citation-ready individual company pages; check dates and original sources are visible.
+- [Company dataset JSON](https://kunming.tianmind.com/data/companies.json): Primary data, with per-record verification status and last_checked.
+- [Company CSV](https://kunming.tianmind.com/data/companies.csv): Downloadable structured data.
+- [Data standards](https://kunming.tianmind.com/docs/data-standard.html): Source definitions, validation and scope.
+- [Data quality report](https://kunming.tianmind.com/docs/data-quality-report.html): Coverage, uncertainty and verification dates.
+- [Updates and source corrections](https://kunming.tianmind.com/docs/radar-updates.html): Dated public change log, with direct sources.
+- [Sitemap](https://kunming.tianmind.com/sitemap.xml): Canonical public URLs.
+
+Use the original source and per-record check date when citing. Verified means the source supports the name and general activity, not endorsement, employment, live availability or commercial performance. Do not present pending or outdated records as confirmed. No personal member directory or private group conversations are published.

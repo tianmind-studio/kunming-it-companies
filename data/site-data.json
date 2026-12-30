@@ -5,7 +5,7 @@
       "city": "Kunming",
       "province": "Yunnan",
       "country": "China",
-      "updated_at": "2026-12-20",
+      "updated_at": "2026-12-30",
       "source_policy": "Every company entry must keep at least one public, source-backed URL. Do not add private contacts or unverifiable hiring claims.",
       "name_zh": "昆明技术机会雷达",
       "description_zh": "面向昆明/云南大学生、开发者、自由职业者和技术创业者的本地技术机会地图。",
@@ -145,12 +145,13 @@
           "软件产品"
         ],
         "website": "https://www.katesoft.com/",
-        "summary_zh": "官网展示医院信息系统、智能化医院管理和医疗信息化相关产品。",
-        "summary_en": "Public website presents hospital information systems and healthcare information management software.",
+        "summary_zh": "官网及补充公开网站均展示昆明软佳科技有限公司及医疗信息系统、医院管理软件相关产品；网站内容支持名称与业务对应。",
+        "summary_en": "Public websites identify Kunming Katesoft Technology and describe hospital information and healthcare software products.",
         "source_urls": [
-          "https://www.katesoft.com/"
+          "https://www.katesoft.com/",
+          "https://www.softplus.dev/"
         ],
-        "source_checked_at": "2026-05-11",
+        "source_checked_at": "2026-12-30",
         "verification": "official_site",
         "status": "active-source-found",
         "name": "昆明软佳科技有限公司",
@@ -158,8 +159,8 @@
         "source_url": "https://www.katesoft.com/",
         "source_type": "official_site",
         "verification_status": "verified",
-        "last_checked": "2026-05-11",
-        "notes": "官网展示医院信息系统、智能化医院管理和医疗信息化相关产品。",
+        "last_checked": "2026-12-30",
+        "notes": "官网及补充公开网站均展示昆明软佳科技有限公司及医疗信息系统、医院管理软件相关产品；网站内容支持名称与业务对应。",
         "opportunities": [
           "partnership"
         ],
@@ -259,31 +260,30 @@
           "网站建设",
           "企业数字化"
         ],
-        "website": "https://www.softplus.dev/",
-        "summary_zh": "官网展示软件开发、AI 应用、网站建设与企业数字化相关服务。",
-        "summary_en": "Public website presents software development, AI application, website development, and enterprise digitalization services.",
+        "website": "",
+        "summary_zh": "原收录链接当前展示昆明软佳科技有限公司的信息，无法据此核验云南软加科技有限公司身份与业务；保留原来源待复核，不判断其经营状态。",
+        "summary_en": "The original link now identifies another company; this record needs re-verification. No inference about business status.",
         "source_urls": [
           "https://www.softplus.dev/"
         ],
-        "source_checked_at": "2026-05-11",
-        "verification": "official_site",
-        "status": "active-source-found",
+        "source_checked_at": "2026-12-30",
+        "verification": "outdated",
+        "status": "source-review-needed",
         "name": "云南软加科技有限公司",
         "english_name": "Yunnan Softplus Technology Co., Ltd.",
         "source_url": "https://www.softplus.dev/",
-        "source_type": "official_site",
-        "verification_status": "verified",
-        "last_checked": "2026-05-11",
-        "notes": "官网展示软件开发、AI 应用、网站建设与企业数字化相关服务。",
+        "source_type": "public_web",
+        "verification_status": "outdated",
+        "last_checked": "2026-12-30",
+        "notes": "原收录链接当前展示昆明软佳科技有限公司的信息，无法据此核验云南软加科技有限公司身份与业务；保留原来源待复核，不判断其经营状态。",
         "opportunities": [
-          "outsourcing",
-          "partnership"
+          "unknown"
         ],
-        "confidence_score": 5,
+        "confidence_score": 1,
         "suitable_for_students": true,
-        "suitable_for_freelancers": true,
-        "suitable_for_job_seekers": true,
-        "suitable_for_founders": true
+        "suitable_for_freelancers": false,
+        "suitable_for_job_seekers": false,
+        "suitable_for_founders": false
       },
       {
         "id": "yunnan-nantian-information",
@@ -2805,6 +2805,129 @@
         "suitable_for_freelancers": true,
         "suitable_for_job_seekers": false,
         "suitable_for_founders": true
+      },
+      {
+        "id": "kunming-xinteng-tech",
+        "name": "昆明新腾科技有限公司",
+        "english_name": "",
+        "city": "昆明",
+        "district": "",
+        "category": "软件开发 / 企业数字化",
+        "tags": [
+          "软件开发",
+          "SaaS",
+          "ERP",
+          "物联网"
+        ],
+        "website": "https://www.xtechcn.com/?categoryId=82",
+        "source_url": "https://www.xtechcn.com/?categoryId=82",
+        "source_urls": [
+          "https://www.xtechcn.com/?categoryId=82"
+        ],
+        "source_type": "official_site",
+        "verification_status": "verified",
+        "last_checked": "2026-12-30",
+        "notes": "官网介绍面向中小企业的定制开发、ERP、SaaS、系统集成和物联网应用。",
+        "opportunities": [
+          "unknown"
+        ],
+        "confidence_score": 5,
+        "suitable_for_students": true,
+        "suitable_for_freelancers": true,
+        "suitable_for_job_seekers": true,
+        "suitable_for_founders": true
+      },
+      {
+        "id": "yunnan-shendu-tech",
+        "name": "云南深度科技有限公司",
+        "english_name": "",
+        "city": "昆明",
+        "district": "五华区",
+        "category": "软件开发 / 企业 SaaS",
+        "tags": [
+          "SaaS",
+          "小程序",
+          "系统集成"
+        ],
+        "website": "https://www.xunruankm.com/about",
+        "source_url": "https://www.xunruankm.com/about",
+        "source_urls": [
+          "https://www.xunruankm.com/about"
+        ],
+        "source_type": "official_site",
+        "verification_status": "verified",
+        "last_checked": "2026-12-30",
+        "notes": "公开产品官网的公司介绍显示其在昆明五华区，提供企业级派单系统、小程序定制及系统集成。",
+        "opportunities": [
+          "unknown"
+        ],
+        "confidence_score": 5,
+        "suitable_for_students": true,
+        "suitable_for_freelancers": true,
+        "suitable_for_job_seekers": true,
+        "suitable_for_founders": true
+      },
+      {
+        "id": "yunnan-zhongke-zhinong",
+        "name": "中科智农（云南）科技有限责任公司",
+        "english_name": "",
+        "city": "昆明",
+        "district": "",
+        "category": "AI / 企业智能化",
+        "tags": [
+          "大模型",
+          "知识库",
+          "智能体",
+          "企业数字化"
+        ],
+        "website": "https://zkzn365.com/about/",
+        "source_url": "https://zkzn365.com/about/",
+        "source_urls": [
+          "https://zkzn365.com/about/"
+        ],
+        "source_type": "official_site",
+        "verification_status": "verified",
+        "last_checked": "2026-12-30",
+        "notes": "官网介绍其在昆明片区开展大模型微调、知识库、多模态及企业级智能体开发。",
+        "opportunities": [
+          "unknown"
+        ],
+        "confidence_score": 5,
+        "suitable_for_students": true,
+        "suitable_for_freelancers": true,
+        "suitable_for_job_seekers": true,
+        "suitable_for_founders": true
+      },
+      {
+        "id": "yunnan-tuojing-information",
+        "name": "云南拓景信息技术有限公司",
+        "english_name": "",
+        "city": "昆明",
+        "district": "官渡区",
+        "category": "软件开发 / AI 应用",
+        "tags": [
+          "AI应用",
+          "企业管理软件",
+          "小程序",
+          "数据服务"
+        ],
+        "website": "https://toogene.com/",
+        "source_url": "https://toogene.com/",
+        "source_urls": [
+          "https://toogene.com/"
+        ],
+        "source_type": "official_site",
+        "verification_status": "verified",
+        "last_checked": "2026-12-30",
+        "notes": "官网介绍定制企业管理系统、移动应用、云服务及智能客服、知识库和流程自动化，公开地址位于昆明官渡区。",
+        "opportunities": [
+          "unknown"
+        ],
+        "confidence_score": 5,
+        "suitable_for_students": true,
+        "suitable_for_freelancers": true,
+        "suitable_for_job_seekers": true,
+        "suitable_for_founders": true
       }
     ]
   },
@@ -3504,6 +3627,18 @@
       "source_url": "https://kjt.yn.gov.cn/",
       "status": "source_homepage",
       "notes": "科技政策、征集和活动通知入口；后续应把具体活动/通知单独核验后再入库。"
+    },
+    {
+      "id": "waytoagi-kunming-video-battle-20261227",
+      "name": "WaytoAGI AI切磋大会：VIDEO BATTLE 昆明站",
+      "event_type": "developer_event",
+      "date": "2026-12-27",
+      "city": "昆明",
+      "venue": "天度集团",
+      "organizer": "WaytoAGI",
+      "source_url": "https://waic.waytoagi.com/events/ai-%E5%88%87%E7%A3%8B%E5%A4%A7%E4%BC%9A-video-battle-%E6%A8%A1%E5%9E%8B%E7%AB%9E%E6%8A%80%E5%9C%BA-%E6%98%86%E6%98%8E-e_e6a8f575c6",
+      "status": "past",
+      "notes": "主办方公开页面列出活动时间、创作议题和现场地点；该场活动日期已过，不是当前报名入口。"
     }
   ],
   "projects": [
